@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DefaultAssociations>
+  <!-- Navigateur Web & PDF : Brave (Program Files) -->
+  <Association Identifier="http"   ProgId="BraveHTML" ApplicationName="Brave" />
+  <Association Identifier="https"  ProgId="BraveHTML" ApplicationName="Brave" />
+  <Association Identifier=".htm"   ProgId="BraveHTML" ApplicationName="Brave" />
+  <Association Identifier=".html"  ProgId="BraveHTML" ApplicationName="Brave" />
+  <Association Identifier=".shtml" ProgId="BraveHTML" ApplicationName="Brave" />
+  <Association Identifier=".xht"   ProgId="BraveHTML" ApplicationName="Brave" />
+  <Association Identifier=".xhtml" ProgId="BraveHTML" ApplicationName="Brave" />
+  <Association Identifier=".pdf"   ProgId="BraveHTML" ApplicationName="Brave" />
+
+  <!-- Photos & Images : qView 7.1 -->
+  <Association Identifier=".jpg"   ProgId="qView.jpg"  ApplicationName="qView" />
+  <Association Identifier=".jpeg"  ProgId="qView.jpeg" ApplicationName="qView" />
+  <Association Identifier=".jpe"   ProgId="qView.jpe"  ApplicationName="qView" />
+  <Association Identifier=".jfif"  ProgId="qView.jfif" ApplicationName="qView" />
+  <Association Identifier=".png"   ProgId="qView.png"  ApplicationName="qView" />
+  <Association Identifier=".bmp"   ProgId="qView.bmp"  ApplicationName="qView" />
+  <Association Identifier=".dib"   ProgId="qView.dib"  ApplicationName="qView" />
+  <Association Identifier=".gif"   ProgId="qView.gif"  ApplicationName="qView" />
+  <Association Identifier=".webp"  ProgId="qView.webp" ApplicationName="qView" />
+  <Association Identifier=".ico"   ProgId="qView.ico"  ApplicationName="qView" />
+  <Association Identifier=".tif"   ProgId="qView.tif"  ApplicationName="qView" />
+  <Association Identifier=".tiff"  ProgId="qView.tiff" ApplicationName="qView" />
+  <Association Identifier=".avif"  ProgId="qView.avif" ApplicationName="qView" />
+  <Association Identifier=".heic"  ProgId="qView.heic" ApplicationName="qView" />
+  <Association Identifier=".heif"  ProgId="qView.heif" ApplicationName="qView" />
+  <Association Identifier=".svg"   ProgId="qView.svg"  ApplicationName="qView" />
+  <Association Identifier=".jxl"   ProgId="qView.jxl"  ApplicationName="qView" />
+  <Association Identifier=".dds"   ProgId="qView.dds"  ApplicationName="qView" />
+  <Association Identifier=".tga"   ProgId="qView.tga"  ApplicationName="qView" />
+  <Association Identifier=".psd"   ProgId="qView.psd"  ApplicationName="qView" />
+
+  <!-- Vidéo : VLC media player 3.0.24 -->
+  <Association Identifier=".mp4"   ProgId="VLC.mp4"   ApplicationName="VLC media player" />
+  <Association Identifier=".m4v"   ProgId="VLC.m4v"   ApplicationName="VLC media player" />
+  <Association Identifier=".mkv"   ProgId="VLC.mkv"   ApplicationName="VLC media player" />
+  <Association Identifier=".avi"   ProgId="VLC.avi"   ApplicationName="VLC media player" />
+  <Association Identifier=".mov"   ProgId="VLC.mov"   ApplicationName="VLC media player" />
+  <Association Identifier=".wmv"   ProgId="VLC.wmv"   ApplicationName="VLC media player" />
+  <Association Identifier=".webm"  ProgId="VLC.webm"  ApplicationName="VLC media player" />
+  <Association Identifier=".flv"   ProgId="VLC.flv"   ApplicationName="VLC media player" />
+  <Association Identifier=".mpg"   ProgId="VLC.mpg"   ApplicationName="VLC media player" />
+  <Association Identifier=".mpeg"  ProgId="VLC.mpeg"  ApplicationName="VLC media player" />
+  <Association Identifier=".m2ts"  ProgId="VLC.m2ts"  ApplicationName="VLC media player" />
+  <Association Identifier=".mts"   ProgId="VLC.mts"   ApplicationName="VLC media player" />
+  <Association Identifier=".ts"    ProgId="VLC.ts"    ApplicationName="VLC media player" />
+  <Association Identifier=".vob"   ProgId="VLC.vob"   ApplicationName="VLC media player" />
+  <Association Identifier=".3gp"   ProgId="VLC.3gp"   ApplicationName="VLC media player" />
+  <Association Identifier=".3g2"   ProgId="VLC.3g2"   ApplicationName="VLC media player" />
+  <Association Identifier=".ogv"   ProgId="VLC.ogv"   ApplicationName="VLC media player" />
+  <Association Identifier=".asf"   ProgId="VLC.asf"   ApplicationName="VLC media player" />
+  <Association Identifier=".rm"    ProgId="VLC.rm"    ApplicationName="VLC media player" />
+  <Association Identifier=".rmvb"  ProgId="VLC.rmvb"  ApplicationName="VLC media player" />
+  <Association Identifier=".divx"  ProgId="VLC.divx"  ApplicationName="VLC media player" />
+  <Association Identifier=".f4v"   ProgId="VLC.f4v"   ApplicationName="VLC media player" />
+
+  <!-- Audio : VLC media player 3.0.24 -->
+  <Association Identifier=".mp3"   ProgId="VLC.mp3"   ApplicationName="VLC media player" />
+  <Association Identifier=".wav"   ProgId="VLC.wav"   ApplicationName="VLC media player" />
+  <Association Identifier=".flac"  ProgId="VLC.flac"  ApplicationName="VLC media player" />
+  <Association Identifier=".ogg"   ProgId="VLC.ogg"   ApplicationName="VLC media player" />
+  <Association Identifier=".oga"   ProgId="VLC.oga"   ApplicationName="VLC media player" />
+  <Association Identifier=".opus"  ProgId="VLC.opus"  ApplicationName="VLC media player" />
+  <Association Identifier=".aac"   ProgId="VLC.aac"   ApplicationName="VLC media player" />
+  <Association Identifier=".m4a"   ProgId="VLC.m4a"   ApplicationName="VLC media player" />
+  <Association Identifier=".wma"   ProgId="VLC.wma"   ApplicationName="VLC media player" />
+  <Association Identifier=".aiff"  ProgId="VLC.aiff"  ApplicationName="VLC media player" />
+  <Association Identifier=".aif"   ProgId="VLC.aif"   ApplicationName="VLC media player" />
+  <Association Identifier=".alac"  ProgId="VLC.alac"  ApplicationName="VLC media player" />
+  <Association Identifier=".ape"   ProgId="VLC.ape"   ApplicationName="VLC media player" />
+  <Association Identifier=".mid"   ProgId="VLC.mid"   ApplicationName="VLC media player" />
+  <Association Identifier=".midi"  ProgId="VLC.midi"  ApplicationName="VLC media player" />
+  <Association Identifier=".m3u"   ProgId="VLC.m3u"   ApplicationName="VLC media player" />
+  <Association Identifier=".m3u8"  ProgId="VLC.m3u8"  ApplicationName="VLC media player" />
+  <Association Identifier=".pls"   ProgId="VLC.pls"   ApplicationName="VLC media player" />
+  <Association Identifier=".ac3"   ProgId="VLC.ac3"   ApplicationName="VLC media player" />
+  <Association Identifier=".dts"   ProgId="VLC.dts"   ApplicationName="VLC media player" />
+  <Association Identifier=".amr"   ProgId="VLC.amr"   ApplicationName="VLC media player" />
+  <Association Identifier=".wv"    ProgId="VLC.wv"    ApplicationName="VLC media player" />
+  <Association Identifier=".mka"   ProgId="VLC.mka"   ApplicationName="VLC media player" />
+
+  <!-- Archives : 7-Zip 26.06 -->
+  <Association Identifier=".zip"   ProgId="7-Zip.zip"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".rar"   ProgId="7-Zip.rar"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".7z"    ProgId="7-Zip.7z"   ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".tar"   ProgId="7-Zip.tar"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".gz"    ProgId="7-Zip.gz"   ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".tgz"   ProgId="7-Zip.tgz"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".bz2"   ProgId="7-Zip.bz2"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".tbz2"  ProgId="7-Zip.tbz2" ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".xz"    ProgId="7-Zip.xz"   ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".txz"   ProgId="7-Zip.txz"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".zst"   ProgId="7-Zip.zst"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".cab"   ProgId="7-Zip.cab"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".001"   ProgId="7-Zip.001"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".arj"   ProgId="7-Zip.arj"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".lzh"   ProgId="7-Zip.lzh"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".lzma"  ProgId="7-Zip.lzma" ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".cpio"  ProgId="7-Zip.cpio" ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".rpm"   ProgId="7-Zip.rpm"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".deb"   ProgId="7-Zip.deb"  ApplicationName="7-Zip File Manager" />
+  <Association Identifier=".z"     ProgId="7-Zip.z"    ApplicationName="7-Zip File Manager" />
+
+  <!-- Texte : Bloc-notes Classique -->
+  <Association Identifier=".txt"   ProgId="txtfile"    ApplicationName="Bloc-notes" />
+</DefaultAssociations>

@@ -1,0 +1,11 @@
+﻿======================================================================
+    EMPREINTE CRYPTOGRAPHIQUE D'ANTERIORITE — MASK 11 BY SIRCH
+======================================================================
+Auteur         : Sirch
+Projet         : MASK 11 (Windows 11 24H2 LTSC Edition)
+Date de build  : 2026-12-18 20:25:18 +01:00
+Taille ISO     : 4.03 Go (4327813120 octets)
+
+SHA-256 ISO    : 81BC9C6D9D4F90CECE3377F7205A73B671A16683F92E471837EAB3FA78FF840C
+SHA-256 Logo   : D0BD20884A61CA0C7253681DE4A7B77C6CCC007196ABD4E7820324F031483F6E
+======================================================================
