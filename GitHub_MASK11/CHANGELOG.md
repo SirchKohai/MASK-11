@@ -25,5 +25,4 @@
 
 ### Outils compagnons
 - **`MASK Framework.exe`** (`341 Ko`, zéro UI, 0 Mo RAM au repos) : vérifie et restaure automatiquement télémétries, signatures *MASK 11 by Sirch*, DLL branding (`basebrd`/`shellbrd`/`winver` re-patchées en direct) et images OS après chaque démarrage et chaque mise à jour Windows (`Event ID 19`).
-- **`MASK NetAnalyzer.exe`** (`354,5 Ko`) : auditeur réseau live + comparateur MASK 11 vs Windows 11 classique.
 - Compression solide finale **`install.esd` (LZMS)** : ISO finale de **4,03 Go**.
