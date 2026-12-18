@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/MASK11_logo_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/MASK11_logo_light.png">
-  <img alt="MASK 11 by Sirch" src="assets/MASK11_logo_light.png" width="540">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SirchKohai/MASK-11/raw/main/GitHub_MASK11/assets/MASK11_logo_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SirchKohai/MASK-11/raw/main/GitHub_MASK11/assets/MASK11_logo_light.png">
+  <img alt="MASK 11 by Sirch" src="https://github.com/SirchKohai/MASK-11/raw/main/GitHub_MASK11/assets/MASK11_logo_light.png" width="540">
 </picture>
 
 ### Un Windows 11 24H2 LTSC ultra-léger, privé, rapide et **jamais cassé** — conçu et signé par **Sirch**.
