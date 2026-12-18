@@ -16,7 +16,8 @@
 
 <br>
 </div>
-
+Je tient a précisez que l'OS a été code par moi mais je me suis aide d'une IA, je préfère être honnête avec la communauté MASK :)
+---
 ## Soutenir le projet
 
 **MASK 11** est un projet indépendant, gratuit et sans aucune publicité ni télémétrie. Si MASK 11 redonne vie à ton PC ou te fait gagner du temps, tu peux soutenir le développement (et aider ma famille :) ) via PayPal :
