@@ -16,7 +16,7 @@
 
 <br>
 </div>
-Je tient a précisez que l'OS a été code par moi mais je me suis aide d'une IA, je préfère être honnête avec la communauté MASK :)
+  Je tient a précisez que l'OS a été code par Microsoft, je l'ai modifier pour l'alléger et donner une vraie expérience , mais je me suis aidé d'une IA, je préfère être honnête avec la communauté MASK :)
 
 ---
 
