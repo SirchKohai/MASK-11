@@ -22,7 +22,18 @@
 
 ---
 
-## Introduction — Pourquoi MASK 11 ?
+## Soutenir le projet
+
+**MASK 11** est un projet indépendant, gratuit et sans aucune publicité ni télémétrie. Si MASK 11 redonne vie à ton PC ou te fait gagner du temps, tu peux soutenir le développement (et aider ma famille :) ) via PayPal :
+
+<div align="center">
+
+[![Faire un don via PayPal](https://img.shields.io/badge/Faire%20un%20don%20via-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/SirchKssosCORP)
+
+</div>
+
+
+## Pourquoi MASK 11 ?
 
 **MASK 11** est une déclinaison personnalisée et durcie de **Windows 11 24H2 IoT Enterprise LTSC (x64, `fr-FR`)**, pensée pour offrir le **meilleur équilibre** entre **sérénité, vie privée, réactivité et compatibilité totale**.
 
@@ -111,18 +122,6 @@ Taille ISO   : 4,03 Go (4 327 813 120 octets)
 SHA-256 ISO  : 81BC9C6D9D4F90CECE3377F7205A73B671A16683F92E471837EAB3FA78FF840C
 SHA-256 Logo : D0BD20884A61CA0C7253681DE4A7B77C6CCC007196ABD4E7820324F031483F6E
 ```
-
----
-
-## Soutenir le projet
-
-**MASK 11** est un projet indépendant, gratuit et sans aucune publicité ni télémétrie. Si MASK 11 redonne vie à ton PC ou te fait gagner du temps, tu peux soutenir le développement (et m'offrir un café) via PayPal :
-
-<div align="center">
-
-[![Faire un don via PayPal](https://img.shields.io/badge/Faire%20un%20don%20via-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/SirchKssosCORP)
-
-</div>
 
 ---
 
