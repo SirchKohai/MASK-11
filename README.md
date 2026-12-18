@@ -15,9 +15,6 @@
 [![Licence](https://img.shields.io/badge/Licence-MIT-64748b?style=for-the-badge)](LICENSE)
 
 <br>
-
-[![Soutenir sur PayPal](https://img.shields.io/badge/Soutenir%20le%20projet-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/SirchKssosCORP)
-
 </div>
 
 ---
