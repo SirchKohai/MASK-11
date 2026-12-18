@@ -102,11 +102,6 @@ Vous installez vos mises à jour directement via le **Windows Update officiel** 
 2. **Vérifier et restaurer les signatures « MASK 11 by Sirch »** (registre, OEM, `bcdedit`).
 3. **Re-patcher en direct les DLL branding** (`basebrd.dll`, `basebrd.dll.mui`, `shellbrd.dll`, `winver.exe.mui`) si Windows Update les remplace — **sans jamais downgrader les DLL Microsoft** — et restaurer les images/avatars/wallpaper depuis le coffre `\Windows\Branding\MASK11\backup\` en cas de modification.
 
-### 6. `MASK NetAnalyzer` (outil d'audit réseau compagnon)
-Application autonome `.NET 4.8` incluse en source dans `tools/MASK_NetAnalyzer/` permettant de capturer en temps réel les connexions DNS/TCP/UDP d'un PC, d'exporter des rapports JSON/HTML et de comparer côte à côte **MASK 11 vs Windows 11 classique**.
-
-
-
 ## Authenticité & Empreinte SHA-256 (Build v1.0)
 
 ```text
