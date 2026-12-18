@@ -31,6 +31,8 @@ Conçu pour être le meilleur allié des :
 - **Petits PC Portables / Milieu de gamme** — faible consommation RAM & CPU, gestion d'alimentation auto-adaptative (batterie sur PC portable / hautes performances sur PC fixe).
 - **Étudiants & Créateurs de contenu** — 100 % fonctionnel dès la première seconde hors-ligne : audio/micro, webcam, Wi-Fi/Bluetooth, impression/PDF, Capture d'écran, Calculatrice, Paint, suite média & bureautique légère déjà prête.
 
+Note pour licence Windows : aucune clé ni outil d'activation n'est inclus dans MASK 11. Vous devez activer le système avec votre propre licence Windows 11 LTSC officielle.
+
 > **Philosophie MASK 11 :** un système **privé** qui ne téléphone pas à Microsoft à chaque clic, mais **jamais cassé** (`WinSxS`, `WinRE`, Windows Update officiel en manuel, Windows Defender local + SmartScreen et tous les pilotes critiques restent intacts).
 
 ---
@@ -103,25 +105,7 @@ Vous installez vos mises à jour directement via le **Windows Update officiel** 
 ### 6. `MASK NetAnalyzer` (outil d'audit réseau compagnon)
 Application autonome `.NET 4.8` incluse en source dans `tools/MASK_NetAnalyzer/` permettant de capturer en temps réel les connexions DNS/TCP/UDP d'un PC, d'exporter des rapports JSON/HTML et de comparer côte à côte **MASK 11 vs Windows 11 classique**.
 
----
 
-## Structure du dépôt
-
-```text
-├── assets/                          # Logos officiels MASK 11 (clair, sombre, bouclier)
-├── config/                          # autounattend.xml, OEMDefaultAssociations.xml, mask11.theme
-├── scripts/                         # Scripts PowerShell de build ISO, patch PE & configuration OS
-├── tools/
-│   ├── MASK_Framework/              # Code source C# du moteur silencieux anti-télémétrie & branding
-│   └── MASK_NetAnalyzer/            # Code source C# de l'analyseur réseau comparatif
-├── CHANGELOG.md                     # Historique détaillé des versions
-├── SIGNATURE_PROUVE_AUTEUR_SIRCH.txt# Empreintes SHA-256 officielles d'antériorité
-└── LICENSE                          # Licence MIT
-```
-
-> **Note légale :** ce dépôt ne contient **aucun fichier binaire ou ISO Microsoft Windows**. Pour construire votre propre ISO MASK 11, utilisez votre propre image officielle **Windows 11 24H2 IoT Enterprise LTSC (x64, `fr-FR`)** avec les scripts du dossier `scripts/` (`wimlib-imagex`, `7-Zip` et Windows ADK `oscdimg`).
-
----
 
 ## Authenticité & Empreinte SHA-256 (Build v1.0)
 
